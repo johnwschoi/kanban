@@ -887,6 +887,9 @@ export default function App(): ReactElement {
 						isGitHistoryOpen={isGitHistoryOpen}
 						hideProjectDependentActions={shouldHideProjectDependentTopBarActions}
 					/>
+					<div className="kb-status-banner flex items-center justify-center bg-accent text-text-primary text-sm font-semibold">
+						HELLO CLINE
+					</div>
 					<div className="relative flex flex-1 min-h-0 min-w-0 overflow-hidden">
 						<div
 							className="kb-home-layout"
