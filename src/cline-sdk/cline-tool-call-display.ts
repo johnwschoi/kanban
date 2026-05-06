@@ -204,7 +204,7 @@ function resolveKanbanCommandDisplay(command: string): ClineToolCallDisplay | nu
 			inputSummary = column;
 		}
 	} else {
-		// trash, delete, start, update — show the task ID or column
+		// done/trash, delete, start, update — show the task ID or column
 		const taskIdMatch = command.match(/--task-id\s+(?:"([^"]*)"|'([^']*)'|(\S+))/);
 		const taskId = taskIdMatch?.[1] ?? taskIdMatch?.[2] ?? taskIdMatch?.[3] ?? null;
 		if (taskId) {

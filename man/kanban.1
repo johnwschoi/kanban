@@ -44,7 +44,7 @@ Subcommands:
 .br
 .B list
 .RI [ --project-path " " path ]
-.RI [ --column " " backlog|in_progress|review ]
+.RI [ --column " " backlog|in_progress|review|done ]
 .br
 .B create
 .B --prompt
@@ -53,7 +53,7 @@ Subcommands:
 .RI [ --base-ref " " branch ]
 .RI [ --start-in-plan-mode " " true|false ]
 .RI [ --auto-review-enabled " " true|false ]
-.RI [ --auto-review-mode " " commit|pr|move_to_trash ]
+.RI [ --auto-review-mode " " commit|pr ]
 .br
 .B update
 .B --task-id
@@ -63,7 +63,7 @@ Subcommands:
 .RI [ --base-ref " " branch ]
 .RI [ --start-in-plan-mode " " true|false ]
 .RI [ --auto-review-enabled " " true|false ]
-.RI [ --auto-review-mode " " commit|pr|move_to_trash ]
+.RI [ --auto-review-mode " " commit|pr ]
 .br
 .B link
 .B --task-id
@@ -80,6 +80,14 @@ Subcommands:
 .B start
 .B --task-id
 .RI " " id
+.RI [ --project-path " " path ]
+.br
+.B done
+.RI " " ( --task-id " " id " | " --column " " backlog|in_progress|review|done )
+.RI [ --project-path " " path ]
+.br
+.B delete
+.RI " " ( --task-id " " id " | " --column " " backlog|in_progress|review|done )
 .RI [ --project-path " " path ]
 
 All task commands return JSON.

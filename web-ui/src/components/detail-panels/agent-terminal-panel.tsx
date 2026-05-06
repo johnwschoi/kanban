@@ -329,8 +329,8 @@ function AgentTerminalPanelLayout({
 							{cancelAutomaticActionLabel}
 						</Button>
 					) : null}
-					<Button variant="danger" fill disabled={isMoveToTrashLoading} onClick={onMoveToTrash}>
-						{isMoveToTrashLoading ? <Spinner size={14} /> : "Move Card To Done"}
+					<Button variant="primary" fill disabled={isMoveToTrashLoading} onClick={onMoveToTrash}>
+						{isMoveToTrashLoading ? <Spinner size={14} /> : "Move Card to Done"}
 					</Button>
 				</div>
 			) : null}
@@ -340,7 +340,7 @@ function AgentTerminalPanelLayout({
 
 export function AgentTerminalPanel(props: AgentTerminalPanelProps): ReactElement {
 	// enabled gates whether this panel should keep a live persistent terminal connection.
-	// We disable it for non-active task contexts so backlog and trash views do not keep extra websocket sockets open.
+	// We disable it for non-active task contexts so backlog and done views do not keep extra websocket sockets open.
 	const sessionControls = usePersistentTerminalSession({
 		taskId: props.taskId,
 		workspaceId: props.workspaceId,

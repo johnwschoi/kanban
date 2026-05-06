@@ -1235,8 +1235,8 @@ export function registerTaskCommand(program: Command): void {
 		);
 
 	task
-		.command("trash")
-		.alias("done")
+		.command("done")
+		.alias("trash")
 		.description("Move a task or an entire column to done and clean up task workspaces.")
 		.option("--task-id <id>", "Task ID.")
 		.option(

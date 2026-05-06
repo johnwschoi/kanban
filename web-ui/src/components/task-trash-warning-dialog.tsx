@@ -68,7 +68,7 @@ export function TaskTrashWarningDialog({
 						? `${warning.taskTitle} has ${warning.fileCount} changed file(s).`
 						: "This task has uncommitted changes."}
 				</AlertDialogDescription>
-				<p>Moving to Done will delete this task worktree. Preserve your work first, then move the task to done.</p>
+				<p>Moving to Done will delete this task worktree. Preserve your work first, then mark the task done.</p>
 				{warning?.workspaceInfo?.path ? (
 					<pre className="overflow-auto rounded-md bg-surface-0 p-3 font-mono text-xs text-text-secondary whitespace-pre-wrap">
 						{formatPathForDisplay(warning.workspaceInfo.path)}

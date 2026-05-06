@@ -12,7 +12,7 @@ import {
 	AlertDialogTitle,
 } from "@/components/ui/dialog";
 
-export function ClearTrashDialog({
+export function ClearDoneDialog({
 	open,
 	taskCount,
 	onCancel,

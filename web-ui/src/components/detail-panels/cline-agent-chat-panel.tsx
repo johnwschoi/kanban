@@ -490,8 +490,8 @@ export const ClineAgentChatPanel = React.forwardRef<ClineAgentChatPanelHandle, C
 								{cancelAutomaticActionLabel}
 							</Button>
 						) : null}
-						<Button variant="danger" fill disabled={isMoveToTrashLoading} onClick={onMoveToTrash}>
-							{isMoveToTrashLoading ? <Spinner size={14} /> : "Move Card To Done"}
+						<Button variant="primary" fill disabled={isMoveToTrashLoading} onClick={onMoveToTrash}>
+							{isMoveToTrashLoading ? <Spinner size={14} /> : "Move Card to Done"}
 						</Button>
 					</div>
 				) : null}

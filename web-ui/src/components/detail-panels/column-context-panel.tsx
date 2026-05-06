@@ -1,5 +1,5 @@
 import { type BeforeCapture, DragDropContext, Droppable, type DropResult } from "@hello-pangea/dnd";
-import { ChevronDown, ChevronRight, Play, Trash2 } from "lucide-react";
+import { CheckCircle2, ChevronDown, ChevronRight, Play } from "lucide-react";
 import type { ReactNode } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
@@ -129,10 +129,10 @@ function ColumnSection({
 				) : null}
 				{canClearTrash ? (
 					<Button
-						icon={<Trash2 size={14} />}
+						icon={<CheckCircle2 size={14} />}
 						variant="ghost"
 						size="sm"
-						className="text-status-red hover:text-status-red"
+						className="text-status-green hover:text-status-green"
 						onClick={onClearTrash}
 						disabled={column.cards.length === 0}
 						aria-label="Clear done"

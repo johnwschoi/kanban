@@ -1,5 +1,5 @@
 import { Droppable } from "@hello-pangea/dnd";
-import { Play, Plus, Trash2 } from "lucide-react";
+import { CheckCircle2, Play, Plus } from "lucide-react";
 import type { MouseEvent as ReactMouseEvent, ReactNode } from "react";
 
 import { BoardCard } from "@/components/board-card";
@@ -121,10 +121,10 @@ export function BoardColumn({
 					) : null}
 					{canClearTrash ? (
 						<Button
-							icon={<Trash2 size={14} />}
+							icon={<CheckCircle2 size={14} />}
 							variant="ghost"
 							size="sm"
-							className="text-status-red hover:text-status-red"
+							className="text-status-green hover:text-status-green"
 							onClick={onClearTrash}
 							disabled={column.cards.length === 0}
 							aria-label="Clear done"

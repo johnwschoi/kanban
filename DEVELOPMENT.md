@@ -48,7 +48,7 @@ Use `http://127.0.0.1:4173` while developing UI so changes hot reload.
 
 Use `npm run dev:full` when you are actively developing Kanban and want fast iteration. It runs the source checkout with `tsx watch` plus the Vite web UI dev server, so runtime changes reload and web UI changes get HMR.
 
-By default, `dev:full` now starts Kanban with `--skip-shutdown-cleanup` so stopping a debug/dev instance does not move cards to Trash or delete task worktrees from your active boards.
+By default, `dev:full` now starts Kanban with `--skip-shutdown-cleanup` so stopping a debug/dev instance does not move cards to Done or delete task worktrees from your active boards.
 
 To opt back into shutdown cleanup while using `dev:full`, run:
 
@@ -69,7 +69,7 @@ The repo includes `.vscode/launch.json` with two configurations:
 
 Shutdown cleanup flags:
 
-- `--skip-shutdown-cleanup`: do not move sessions to trash or delete task worktrees on shutdown
+- `--skip-shutdown-cleanup`: do not move sessions to done or delete task worktrees on shutdown
 
 ## Build and run packaged CLI
 
